@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>إدارة التعليقات</title>
+  <script src="./js/theme-init.js"></script>
+  <link rel="icon" href="images/general/favicon.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="./css/comments.css">
+  <script type="module" src="./js/admin-comments.js"></script>
+</head>
+<body class="fb-admin">
+  <div class="fb-wrap">
+    <a href="index.html" class="fb-home" data-feedback-text="home">الرئيسية</a>
+    <header class="fb-bar">
+      <h1 data-feedback-text="admin">إدارة التعليقات</h1>
+      <div class="fb-actions">
+        <button type="button" id="language" lang="en">English</button>
+        <button type="button" id="theme" data-feedback-text="dark">الوضع الليلي</button>
+      </div>
+    </header>
+    <main class="fb-panel">
+      <form id="login" class="fb-form" hidden>
+        <label><span data-feedback-text="email">البريد الإلكتروني</span><input name="email" type="email" dir="ltr" required autocomplete="username"></label>
+        <label><span data-feedback-text="password">كلمة المرور</span><input name="password" type="password" required autocomplete="current-password"></label>
+        <button type="submit" data-feedback-text="login">دخول</button>
+      </form>
+      <div id="moderation" hidden>
+        <div class="fb-actions">
+          <label><span data-feedback-text="filter">عرض التعليقات</span>
+            <select id="filter">
+              <option value="pending" data-feedback-text="pending">بانتظار الموافقة</option>
+              <option value="approved" data-feedback-text="approved">منشورة</option>
+            </select>
+          </label>
+          <button type="button" id="logout" data-feedback-text="logout">خروج</button>
+        </div>
+        <div id="list" class="fb-list"></div>
+        <div class="fb-actions">
+          <button type="button" id="prev" data-feedback-text="prev" hidden>السابق</button>
+          <button type="button" id="next" data-feedback-text="next" hidden>التالي</button>
+        </div>
+      </div>
+      <p role="status" class="fb-status" id="status"></p>
+      <button id="retry" type="button" data-feedback-text="retry" hidden>إعادة المحاولة</button>
+    </main>
+  </div>
+</body>
+</html>
